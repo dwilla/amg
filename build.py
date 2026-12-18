@@ -71,6 +71,7 @@ def build_page(src_file: Path) -> None:
         'header': partial('header'),
         'nav':    build_nav(page_key),
         'footer': partial('footer'),
+        'announcement': partial('announcement'),
     }
 
     for name, html in replacements.items():
